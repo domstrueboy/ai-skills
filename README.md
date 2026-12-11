@@ -5,7 +5,8 @@ Personal skills in the open Agent Skills format: one folder per skill, each with
 | Skill | What it does |
 |---|---|
 | `monthly-summary` | Turns a month of worklogs into a short list for my manager, ready to paste into Telegram |
-| `disk-cleanup` | Finds and frees disk space on a Windows + WSL2 laptop |
+| `disk-cleanup` | Finds and frees disk space on my own Windows + WSL2 laptop (knows its setup), and finds what keeps it busy when it should be idle |
+| `windows-disk-cleanup` | Same job for any Windows 10/11 computer, any agent, including what keeps it busy while idle; includes read-only scan scripts |
 | `feature-overview` | Builds a reading guide with embedded mockups for a new section, from its tickets, spec and Figma, plus the open points |
 
 ## Install on a new machine
@@ -23,6 +24,8 @@ done
 Other tools may use their own folder (for example `~/.codex/skills`, `~/.copilot/skills`, `~/.gemini/skills`). Check the tool's documentation and add a link the same way.
 
 If a tool doesn't follow symlinks, copy the folders instead.
+
+Link only one of the two disk cleanup skills on a machine, or they both trigger on the same request: `disk-cleanup` on my own laptop, `windows-disk-cleanup` everywhere else.
 
 ### Windows tools
 
